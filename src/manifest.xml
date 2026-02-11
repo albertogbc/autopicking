@@ -1,0 +1,4 @@
+<manifest projecttype="ACCOUNTCUSTOMIZATION">
+  <projectname>fulfillment_invoice</projectname>
+  <frameworkversion>1.0</frameworkversion>
+</manifest>

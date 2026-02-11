@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "removeComments": false,
+    "module": "amd",
+    "target": "es2020",
+    "moduleResolution": "node",
+    "sourceMap": false,
+    "newLine": "LF",
+    "noUnusedLocals": true,
+    "experimentalDecorators": true,
+    "baseUrl": ".",
+    "lib": ["es2020", "DOM"],
+     "paths": {
+      "N": [
+        "./node_modules/@hitc/netsuite-types/N"
+      ],
+      "N/*": [
+        "./node_modules/@hitc/netsuite-types/N/*"
+      ]
+    },
+    "outDir": "src/FileCabinet/SuiteScripts/fulfillment-invoice"
+  },
+   "exclude": [
+    "node_modules"
+  ],
+  "include": [
+    "src/**/*.ts"
+  ]
+}
